@@ -1,0 +1,50 @@
+print("1. Очистка и регистр")
+s = "   Привет, Python!   "
+s = s.strip()
+print(s)
+print(s.upper())
+print(s.lower())
+
+print("2. Индексы и срезы")
+s = "программа"
+print(s[0])
+print(s[-1])
+print(s[:3])
+print(s[::-1])
+
+print("3. Разбиение и сборка")
+s = "Иванов Иван Иванович"
+a = s.split()
+for x in a:
+    print(x)
+print(" | ".join(a))
+
+print("4. Каталог товаров")
+d = {"яблоко": 80, "груша": 120}
+d["слива"] = 150
+d["яблоко"] = 90
+del d["груша"]
+print(d)
+print(len(d))
+
+
+print("5. Профиль студента")
+d = {"name": "Аня", "group": "ИВТ-21"}
+print(d["name"])
+print(d.get("age", "не указан"))
+print("group" in d)
+
+print("6. Успешные результаты")
+d = {"Аня": 85, "Борис": 54, "Вера": 91}
+for name, score in d.items():
+    if score >= 60:
+        print(f"{name} - {score}")
+
+print("7. Сколько раз встречается каждый город?")
+s = "москва казань москва"
+a = s.split()
+d = {}
+for x in a:
+    d[x] = d.get(x, 0) + 1
+for x, n in d.items():
+    print(x, n)
